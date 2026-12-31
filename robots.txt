@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dilipagarwal3090.github.io/sitemap.xml
